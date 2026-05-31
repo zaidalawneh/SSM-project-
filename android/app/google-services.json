@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "998521900797",
+    "project_id": "ssm-app-fbbf4",
+    "storage_bucket": "ssm-app-fbbf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998521900797:android:8440577d2d893bdb80f894",
+        "android_client_info": {
+          "package_name": "com.ssm.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjbKtbBKZMNrtzJHvB0AoVvqmumLZ_eTE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
